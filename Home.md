@@ -3,8 +3,13 @@ Program ini adalah skrip MIPS Assembly untuk menghitung luas bujur sangkar beser
 Selain itu, program juga dilengkapi validasi input (hanya menerima bilangan positif dan sisi yang sama) serta opsi untuk keluar dari program dengan memasukkan kode 1001. Program ini merupakan bagian dari tugas praktikum Organisasi dan Arsitektur Komputer.
 
 Fitur Utama
+
 ✅ Validasi input sisi (bilangan positif & sisi harus sama)
+
 ✅ Penghitungan luas menggunakan logika perkalian manual (looping penjumlahan)
+
 ✅ Klasifikasi hasil luas ke dalam 3 kategori
+
 ✅ Dapat keluar dari program dengan perintah khusus
+
 ✅ Menampilkan informasi anggota kelompok
